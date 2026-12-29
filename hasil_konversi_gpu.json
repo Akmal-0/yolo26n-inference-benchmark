@@ -1,0 +1,74 @@
+[
+  {
+    "nama": "E4-gpu-pytorch",
+    "file": "champion/best.pt",
+    "format": "pt",
+    "imgsz": 416,
+    "val_mAP50": 0.9997,
+    "val_mAP50_95": 0.9503,
+    "val_precision": 0.9945,
+    "val_recall": 0.9932,
+    "latency_ms": 8.5,
+    "latency_p95_ms": 9.36,
+    "fps": 117.6,
+    "ap_per_kelas": {
+      "blue_earth_block": 0.9655,
+      "red_earth_block": 0.9082,
+      "sky_block": 0.9772
+    },
+    "perangkat": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "ukuran_mb": 5.42,
+    "batch": 1,
+    "warmup": 10,
+    "jumlah_gambar_fps": 50,
+    "jumlah_gambar_val": 888
+  },
+  {
+    "nama": "E4-gpu-onnx",
+    "file": "champion/gpu/best.onnx",
+    "format": "onnx",
+    "imgsz": 416,
+    "val_mAP50": 0.9997,
+    "val_mAP50_95": 0.9498,
+    "val_precision": 0.9945,
+    "val_recall": 0.9932,
+    "latency_ms": 6.4,
+    "latency_p95_ms": 6.74,
+    "fps": 156.3,
+    "ap_per_kelas": {
+      "blue_earth_block": 0.9641,
+      "red_earth_block": 0.9082,
+      "sky_block": 0.9772
+    },
+    "perangkat": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "ukuran_mb": 9.76,
+    "batch": 1,
+    "warmup": 10,
+    "jumlah_gambar_fps": 50,
+    "jumlah_gambar_val": 888
+  },
+  {
+    "nama": "E4-gpu-trt-fp16",
+    "file": "champion/gpu/best.engine",
+    "format": "tensorrt-fp16",
+    "imgsz": 416,
+    "val_mAP50": 0.9997,
+    "val_mAP50_95": 0.9499,
+    "val_precision": 0.9945,
+    "val_recall": 0.9932,
+    "latency_ms": 4.21,
+    "latency_p95_ms": 4.58,
+    "fps": 237.3,
+    "ap_per_kelas": {
+      "blue_earth_block": 0.9638,
+      "red_earth_block": 0.9099,
+      "sky_block": 0.9761
+    },
+    "perangkat": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "ukuran_mb": 7.37,
+    "batch": 1,
+    "warmup": 10,
+    "jumlah_gambar_fps": 50,
+    "jumlah_gambar_val": 888
+  }
+]

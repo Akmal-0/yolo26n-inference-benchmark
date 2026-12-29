@@ -1,0 +1,47 @@
+# Python, virtual environments, and local configuration
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.venv-*/
+venv/
+.env
+.env.*
+!.env.example
+
+# MLflow, benchmark runs, and local dataset
+/state/
+/mlruns/
+/runs/
+/dataset_bbox_split/
+mlflow.db
+mlflow.db-*
+*.cache
+*.log
+
+# Generated checkpoints, exports, and original training arguments
+/champion/*
+!/champion/champion.json
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+*_openvino_model/
+
+# Local teaching materials, exploratory results, and editable reports
+/_arsip/
+/hasil_konversi.json
+/docs/laporan/*.docx
+~$*
+.~lock.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.tmp

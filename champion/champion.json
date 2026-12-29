@@ -1,0 +1,9 @@
+{
+  "run_id": "4cef726fc9a04eac868ae63d1de40ca7",
+  "nama": "E4_epochs50",
+  "imgsz": 416,
+  "data": "dataset_bbox_split/data.yaml",
+  "dataset_sidik_jari": "B22C2E4BD1EE",
+  "pytorch_val_mAP50_95": 0.9509,
+  "pytorch_latency_ms": 7.7502717999777815
+}

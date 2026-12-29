@@ -1,0 +1,5 @@
+-r requirements-base.txt
+onnx==1.24.0
+onnxruntime==1.32.0
+onnxslim==0.1.101
+openvino==2026.5.1
